@@ -1,0 +1,4 @@
+.DS_Store
+.claude/
+design-prompt.yaml
+image/Gemini_Generated_Image_*.png
